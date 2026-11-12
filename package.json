@@ -1,22 +1,47 @@
 {
-  "name": "videochat-federico-santorsola",
+  "name": "relay-connect",
   "version": "1.0.0",
   "private": true,
-  "author": "Federico Santorsola",
+  "type": "module",
+  "engines": {
+    "node": ">=22.22.1"
+  },
   "scripts": {
-    "start": "node index.js",
-    "build": "node build.cjs",
-    "test": "node --test test/*.test.cjs"
+    "dev": "node scripts/dev.mjs",
+    "start": "node dist/server/server/main.js --production",
+    "build": "tsc --noEmit && vite build && tsc -p tsconfig.server.json",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "test": "node scripts/test.mjs",
+    "seed": "tsx server/seed.ts",
+    "migrate": "tsx server/import-relay.ts",
+    "test:browser": "node scripts/browser.mjs",
+    "licenses:generate": "node scripts/notices.mjs"
   },
   "dependencies": {
-    "react": "17.0.2",
-    "react-dom": "17.0.2",
-    "@material-ui/core": "4.12.4",
-    "@material-ui/icons": "4.11.3",
-    "socket.io": "4.8.1",
-    "socket.io-client": "4.8.1"
+    "lucide-react": "^0.468.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "sharp": "^0.35.5",
+    "socket.io": "^4.8.1",
+    "socket.io-client": "^4.8.1"
   },
   "devDependencies": {
-    "esbuild": "0.27.1"
+    "@eslint/js": "^10.0.1",
+    "@types/node": "^22.0.0",
+    "@types/react": "^18.3.0",
+    "@types/react-dom": "^18.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "eslint": "^10.14.0",
+    "globals": "^17.0.0",
+    "playwright": "^1.58.0",
+    "prettier": "^3.10.1",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3",
+    "typescript-eslint": "^8.72.2",
+    "vite": "^8.3.8"
+  },
+  "overrides": {
+    "minimatch": "^11.0.1"
   }
 }

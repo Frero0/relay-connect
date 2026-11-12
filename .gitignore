@@ -17,3 +17,16 @@ backups/
 .eslintcache
 coverage/
 test-results/
+source-backup/
+import-report.json
+*.bak
+*.p12
+*.7z
+*.rar
+*.tar
+*.gz
+*.tmp
+*.tsbuildinfo
+.DS_Store
+.cache/
+playwright-report/
