@@ -1,0 +1,22 @@
+{
+  "name": "videochat-federico-santorsola",
+  "version": "1.0.0",
+  "private": true,
+  "author": "Federico Santorsola",
+  "scripts": {
+    "start": "node index.js",
+    "build": "node build.cjs",
+    "test": "node --test test/*.test.cjs"
+  },
+  "dependencies": {
+    "react": "17.0.2",
+    "react-dom": "17.0.2",
+    "@material-ui/core": "4.12.4",
+    "@material-ui/icons": "4.11.3",
+    "socket.io": "4.8.1",
+    "socket.io-client": "4.8.1"
+  },
+  "devDependencies": {
+    "esbuild": "0.27.1"
+  }
+}
